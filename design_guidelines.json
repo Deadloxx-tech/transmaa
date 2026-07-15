@@ -1,0 +1,112 @@
+{
+  "theme_strategy": {
+    "mode": "dark",
+    "rationale": "Logistics requires a highly trustworthy, premium, and industrial look. Dark mode with high-contrast safety accents (Neon Orange / Warning Yellow) establishes authority and clarity."
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Unbounded, sans-serif",
+      "weights": ["600", "800"],
+      "usage": "Hero titles, section headers, key metrics."
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["400", "500", "600"],
+      "usage": "Paragraphs, dashboard data, form labels."
+    },
+    "mono": {
+      "font_family": "IBM Plex Mono, monospace",
+      "weights": ["400", "600"],
+      "usage": "AWB numbers, order IDs, technical data."
+    },
+    "forbidden_fonts": ["Inter", "Roboto", "Space Grotesk"]
+  },
+  "colors": {
+    "primary": "#FF4500",
+    "primary_hover": "#E63E00",
+    "secondary": "#FACC15",
+    "background_base": "#0A0A0A",
+    "background_surface": "#171717",
+    "background_card": "#262626",
+    "text_primary": "#F8FAFC",
+    "text_secondary": "#94A3B8",
+    "success": "#22C55E",
+    "warning": "#F59E0B",
+    "error": "#EF4444",
+    "forbidden_colors": ["#7351B7", "purple", "violet"]
+  },
+  "visual_enhancers": {
+    "surfaces": "Use 1px borders (border-white/10) with solid dark backgrounds. Avoid muddy glassmorphism for data tables.",
+    "shadows": "Minimal outer glow on primary CTAs (shadow-[0_0_15px_rgba(255,69,0,0.4)]).",
+    "textures": "Subtle noise overlay (opacity-5) on hero sections to avoid digital flatness."
+  },
+  "layouts": {
+    "landing_page": {
+      "hero": "Dark overlay (bg-black/60) over logistics background video or image. Huge typography (text-5xl to text-6xl+).",
+      "reel_banner": "Horizontal moving marquee using react-fast-marquee showing stats or key features across the screen.",
+      "auth_card": "Two-panel side-by-side card. Left: FOR BUSINESS (Phone input + Continue OR Google/Email). Right: FOR ORDER TRACKING (Mobile/Order ID/AWB radio + Track Now). Distinct separation using borders.",
+      "truck_gallery": "Sliding carousel component showcasing mini truck, LCV, tempo, container."
+    },
+    "dashboards": {
+      "grid": "High density bento grid (grid-cols-1 md:grid-cols-4) with gap-4 or gap-6 for Staff and Driver interfaces.",
+      "navigation": "Sidebar with Phosphor Icons. Clear highlight for active states."
+    }
+  },
+  "motion": {
+    "scrolling": "Use 'lenis' for smooth momentum story-driven scrolling.",
+    "interactions": "Hover states on all buttons (scale up slightly, increase brightness).",
+    "page_transitions": "Framer Motion fade-in and slide-up for sections as they enter viewport."
+  },
+  "components": {
+    "buttons": "Sharp rectangular or slightly rounded (rounded-md) based on context. Primary uses solid #FF4500, secondary uses transparent with border.",
+    "inputs": "Solid #171717 background, border-white/20, focus:border-primary.",
+    "timeline": "Vertical step timeline for tracking (Waiting -> Verified -> Accepted -> On the Way -> Delivered).",
+    "maps": "Dark themed Google Map integration card for pickup/drop."
+  },
+  "accessibility": {
+    "contrast": "Ensure text contrast ratio of at least 4.5:1. Active states must be clearly visible.",
+    "testing": "All interactive elements MUST include data-testid attribute."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1592805144716-feeccccef5ac?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHw0fHx0cnVjayUyMGxvZ2lzdGljcyUyMGhpZ2h3YXklMjBzdW5zZXR8ZW58MHx8fHwxNzgzNTQ3MTk1fDA&ixlib=rb-4.1.0&q=85",
+        "category": "hero_background",
+        "description": "Red truck on highway during sunset."
+      },
+      {
+        "url": "https://images.pexels.com/photos/38136632/pexels-photo-38136632.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "warehouse_staff",
+        "description": "Warehouse worker with tablet, representing Staff/Admin role."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1614976523626-d598aafd4fda?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxjb21tZXJjaWFsJTIwZGVsaXZlcnklMjB2YW58ZW58MHx8fHwxNzgzNTQ3MTk1fDA&ixlib=rb-4.1.0&q=85",
+        "category": "commercial_vehicles",
+        "description": "White commercial van for vehicle gallery."
+      }
+    ]
+  },
+  "libraries": {
+    "icons": "@phosphor-icons/react",
+    "animations": "framer-motion, @studio-freight/lenis",
+    "marquee": "react-fast-marquee"
+  },
+  "instructions_to_main_agent": [
+    "NOTE: Write all React components in .js or .jsx files, NOT .tsx files.",
+    "Install required dependencies: yarn add @phosphor-icons/react framer-motion react-fast-marquee @studio-freight/lenis",
+    "Use react-fast-marquee for the reel banner moving from start to end.",
+    "Implement the two-panel Auth Card exactly as specified: FOR BUSINESS and FOR ORDER TRACKING.",
+    "Do NOT implement Shopify signup (only Google, Email, Phone).",
+    "Use Google Maps API or placeholder map component with dark styling for pickup/drop locations.",
+    "Build a real-time order tracking timeline component.",
+    "Ensure all buttons, inputs, and key interactions have data-testid attributes."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not center-align layouts by default.",
+    "Avoid simplistic gradients and generic styling.",
+    "Use layered elements with z-index hierarchy.",
+    "Implement micro-animations on all interactive elements.",
+    "Use generous spacing (p-8, p-12).",
+    "NEVER use placeholder text for images; use provided URLs."
+  ]
+}
